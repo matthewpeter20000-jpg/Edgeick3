@@ -11,7 +11,8 @@ An Android app that takes up to 25 football matches, has a server research each 
 ## What has and has not been tested
 
 - **Tested:** the server's type-check, build and 33 automated tests, including full runs against simulated versions of Gemini, API-Football, football-data.org and The Odds API. The app's parsing tests pass, and every screen was exercised in a browser against the running server.
-- **Not tested yet:** the APK build, the app on a real phone, and calls to the real APIs. The project was written without access to package registries, an Android SDK or API keys. There are no lockfiles for the same reason. Your first `npm install` creates them, and you should commit them.
+- **Built:** the APK compiles on GitHub Actions, and the app passes its type-check there.
+- **Not tested yet:** the app on a real phone, and calls to the real APIs, since no API keys were available. There are no lockfiles yet. Run `npm install` in `backend/` and `mobile/` on a computer and commit the `package-lock.json` files to stop library versions drifting between builds.
 - Run **Test data services** in the app (or `npm run check:keys` in `backend/`) before anything else. It makes one small live call to each service and shows what fails.
 
 ## 1. Start the server
