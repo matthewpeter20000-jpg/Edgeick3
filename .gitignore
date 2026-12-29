@@ -1,0 +1,15 @@
+node_modules/
+dist/
+/backend/data/
+.env
+.env.*
+!.env.example
+.expo/
+expo-env.d.ts
+mobile/android/
+mobile/ios/
+*.apk
+*.aab
+*.keystore
+*.jks
+.DS_Store

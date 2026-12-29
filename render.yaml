@@ -1,0 +1,23 @@
+# Render blueprint: New > Blueprint, pick this repository, then fill in the secrets it asks for.
+services:
+  - type: web
+    name: edgepick3
+    runtime: docker
+    rootDir: backend
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: PORT
+        value: 8787
+      - key: TRUST_PROXY
+        value: 1
+      - key: APP_ACCESS_TOKEN
+        generateValue: true
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: API_FOOTBALL_KEY
+        sync: false
+      - key: FOOTBALL_DATA_KEY
+        sync: false
+      - key: ODDS_API_KEY
+        sync: false
