@@ -1,4 +1,5 @@
-# Render blueprint: New > Blueprint, pick this repository, then fill in the secrets it asks for.
+# Render blueprint: New > Blueprint, pick this repository, then paste your Gemini key when asked.
+# Optional data keys (see backend/.env.example) can be added later on the service's Environment tab.
 services:
   - type: web
     name: edgepick3
@@ -14,10 +15,4 @@ services:
       - key: APP_ACCESS_TOKEN
         generateValue: true
       - key: GEMINI_API_KEY
-        sync: false
-      - key: API_FOOTBALL_KEY
-        sync: false
-      - key: FOOTBALL_DATA_KEY
-        sync: false
-      - key: ODDS_API_KEY
         sync: false
