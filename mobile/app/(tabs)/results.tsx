@@ -50,7 +50,7 @@ export default function ResultsScreen() {
           <T style={{ paddingHorizontal: space.l }}>
             Finished analyses are kept here. After a match, open its report and mark the pick as won or lost to see how the estimates hold up.
           </T>
-        ) : null
+        ) : undefined
       }
       renderItem={({ item: r }) => (
         <View style={s.row}>
